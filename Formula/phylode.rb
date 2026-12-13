@@ -8,9 +8,9 @@
 class Phylode < Formula
   desc "DNS gatekeeper that blocks ads and trackers for every device on the network"
   homepage "https://github.com/JonathansDev/Phylode"
-  url "https://github.com/JonathansDev/Phylode/releases/download/1.2.0/phylode-1.2.0-arm64.tar.gz"
-  version "1.2.0"
-  sha256 "f5830b7da8eb62fc94b2f1cf3e37b80967704a019422d5c4aa6cdeac2f8884b0"
+  url "https://github.com/JonathansDev/Phylode/releases/download/1.0/phylode-1.0.0-arm64.tar.gz"
+  version "1.0.0"
+  sha256 "111dbf5335967551cb4966f78b2bcc34d873a3a586a1533eeeb5b91ceaefb12b"
   license any_of: ["MIT", "Apache-2.0"]
 
   keg_only "it installs itself to /usr/local/bin with sudo, and that copy is the one to run"
